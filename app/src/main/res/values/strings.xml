@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glyph Decibel</string>
+    <string name="toy_name">Decibel</string>
+    <string name="toy_summary">Real-time sound level meter on your Glyph Matrix</string>
+</resources>
